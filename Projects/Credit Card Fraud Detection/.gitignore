@@ -1,0 +1,2 @@
+# Ignore raw dataset (>100 MB GitHub limit); compressed copy is tracked as creditcard.csv.zip
+creditcard.csv
